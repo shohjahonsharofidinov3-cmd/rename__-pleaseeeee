@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+    font-family: "Nunito Sans", sans-serif;
+    background-color: #202C36;
+}
+
+
+header {
+    background-color: #2B3844;
+}
+
+
+
+.container {
+    max-width: 1171px;
+    margin: auto;
+
+}
+
+
+.first {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 23px;
+}
+
+
+.first p {
+    width: 80px;
+    font-size: 16px;
+    color: white;
+}
+
+
+.first h1 {
+    width: 230px;
+    font-size: 24px;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+.same__but {
+    width: 480px;
+    padding: 18px 74px;
+    background-color: #2B3844;
+    border: none;
+    margin-top: 48px;
+    color: white;
+    border-radius: 8px;
+}
+
+.input {
+    position: relative;
+}
+
+.fa-magnifying-glass {
+    position: absolute;
+    color: white;
+    top: 65px;
+    left: 32px;
+}
+
+.same__but::placeholder {
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+.cards{
+    display: flex;
+    gap: 30px;
+    
+}
+
+
+
+
+.card {
+    margin-top: 48px;
+    width: 310px;
+    height: 264px;
+    background-color: #2B3844;
+    border-radius: 5px;
+}
+
+
+.card img {
+
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+    padding-top: 10px;
+
+}
+
+
+
+
+.card h1{
+    width: 77px;
+    font-size: 18px;
+    color: white;
+    align-items: center;
+    margin: auto;
+ text-align: center;
+    margin-top: 32px;
+}
+
+
+
+.gg{
+    width: 240px;
+    font-size: 18px;
+    margin: auto;
+    color: white;
+    margin-top: 29px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:834px) {
+    .first h1 {
+        width: 175px;
+        font-size: 18px;
+    }
+
+    .first {
+        padding: 34px 27px;
+    }
+
+    .first p {
+        width: 90px;
+        font-size: 18px;
+    }
+
+
+    .same__but {
+        width: 100%;
+
+
+
+    }
+
+
+    .container {
+        padding: 0 34px;
+    }
+
+    .same__but {
+        width: 100%;
+        padding: 40px 100px;
+        border-radius: 18px;
+    }
+
+
+    .same__but::placeholder {
+        color: white;
+        width: 217px;
+        font-size: 20px;
+    }
+
+
+    .fa-magnifying-glass {
+        top: 85px;
+        left: 50px;
+    }
+
+
+    .cards{
+        flex-wrap: wrap;
+        display: flex;
+        justify-content: center;
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:540px) {
+    .first h1 {
+        width: 135px;
+        font-size: 14px
+    }
+
+
+    .first {
+        padding: 16px 30px;
+    }
+
+    .first p {
+        width: 60px;
+        font-size: 12px;
+    }
+}
